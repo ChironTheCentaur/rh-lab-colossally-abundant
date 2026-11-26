@@ -1,0 +1,12 @@
+InfiniteColossallyAbundant (standalone package)
+Copyright 2026 Sky (GitHub: ChironTheCentaur)
+
+The original work in this package (CAInfiniteFC/, LeanClassics/, InfiniteColossallyAbundant.lean, check.py,
+AxiomAudit.lean, PlantedSorry.lean, controls/) is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The definition `IsColossallyAbundant` and the statement of `infinite_colossallyAbundant` in CAInfiniteFC/Main.lean
+are copied verbatim from google-deepmind/formal-conjectures
+(FormalConjectures/Wikipedia/ColossallyAbundantNumber.lean, commit ea8e3e19), Copyright The Formal Conjectures
+Authors, licensed under the Apache License, Version 2.0.
+
+Mathlib and the Lean toolchain packages are fetched at build time and are not included.
